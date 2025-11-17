@@ -32,3 +32,4 @@ For each criteria item there is also a button to enter custom feedback: `FdBk`. 
 
 # Exporting Graded Rubrics for Students
 
+After all students and problems have been assessed, you can use DEXTER to generate grade reports to distribute to students. In the menu bar, select `Export > All Students (PDF)...` which will prompt you to select a folder to store a PDF for each student. The report will show each problem's total score, its weight compared to other problems, and each criteria item. Criteria items will also include any optional feedback via the `FdBk` button.
