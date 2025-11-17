@@ -1,12 +1,10 @@
-# Usage Handbook
-
 This guide shows how to create new projects, create and import rubrics, and import class lists.
 
-## Preparing Class Lists for DEXTER
+# Preparing Class Lists for DEXTER
 
 The first step is to source a class list. There are three methods to creating a class list: Import from Canvas, Import from myMSOE, or manually.
 
-### Importing from Canvas LMS
+## Importing from Canvas LMS
 
 1. Navigate to your Canvas course’s **Home page**.
 2. On the rightmost side of the window, click the **New Analytics** button. 
@@ -31,7 +29,7 @@ The first step is to source a class list. There are three methods to creating a 
 
 4. A `.csv` file should be downloaded. The default name is likely not ideal. Consider renaming the .csv file. You can store this anywhere on your computer but remember where you put it. When you create a new DEXTER project, you will select this file via your file explorer.
 
-### Manual Student List
+## Manual Student List
 
 >[!NOTE]
 >Not yet implemented
