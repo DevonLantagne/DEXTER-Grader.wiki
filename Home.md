@@ -1,3 +1,3 @@
 # Welcome to the DEXTER-Grader wiki!
 
-Here you will find guides on setup and usage for DEXTER Grader.
+Here you will find guides on setup and usage for DEXTER Grader. Check the right side of this page to see a list of all Wiki pages.
