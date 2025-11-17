@@ -23,9 +23,9 @@ The first step is to source a class list. There are three methods to creating a 
 
 <p align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="images/importCanvas2.png">
-        <source media="(prefers-color-scheme: light)" srcset="images/importCanvas2.png">
-        <img alt="Obtaining a class roster" src="images/importCanvas2.png" width="650">
+        <source media="(prefers-color-scheme: dark)" srcset="https://github.com/DevonLantagne/DEXTER-Grader/blob/main/docs/images/importCanvas2.png">
+        <source media="(prefers-color-scheme: light)" srcset="https://github.com/DevonLantagne/DEXTER-Grader/blob/main/docs/images/importCanvas2.png">
+        <img alt="Obtaining a class roster" src="https://github.com/DevonLantagne/DEXTER-Grader/blob/main/docs/images/importCanvas2.png" width="650">
     </picture>
 </p>
 
@@ -68,7 +68,7 @@ Below is a typical rubric format with all columns. This rubric has two problems:
 
 <p align="center">
     <picture>
-        <img alt="Example Rubric - Standard" src="images/rubricexample1.png" width="650">
+        <img alt="Example Rubric - Standard" src="https://github.com/DevonLantagne/DEXTER-Grader/blob/main/docs/images/rubricexample1.png" width="650">
     </picture>
 </p>
 
@@ -78,7 +78,7 @@ Here is an example without the optional Part and Criteria Description columns.
 
 <p align="center">
     <picture>
-        <img alt="Example Rubric of only required columns" src="images/rubricexample2.png" width="650">
+        <img alt="Example Rubric of only required columns" src="https://github.com/DevonLantagne/DEXTER-Grader/blob/main/docs/images/rubricexample2.png" width="650">
     </picture>
 </p>
 
@@ -88,7 +88,7 @@ In this example, the empty rows beneath the Problem and Problem Weight header ca
 
 <p align="center">
     <picture>
-        <img alt="A rubric with merge cells" src="images/rubricexample3.png" width="650">
+        <img alt="A rubric with merge cells" src="https://github.com/DevonLantagne/DEXTER-Grader/blob/main/docs/images/rubricexample3.png" width="650">
     </picture>
 </p>
 
@@ -100,6 +100,6 @@ Below are some ways NOT to format the rubric. In this example, there are two vio
 
 <p align="center">
     <picture>
-        <img alt="Bad rubric formatting" src="images/rubricexample4.png" width="650">
+        <img alt="Bad rubric formatting" src="https://github.com/DevonLantagne/DEXTER-Grader/blob/main/docs/images/rubricexample4.png" width="650">
     </picture>
 </p>
