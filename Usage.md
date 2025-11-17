@@ -13,9 +13,9 @@ The first step is to source a class list. There are three methods to creating a 
 
 <p align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="images/importCanvas1.png">
-        <source media="(prefers-color-scheme: light)" srcset="images/importCanvas1.png">
-        <img alt="Select New Analytics" src="images/importCanvas1.png" width="250">
+        <source media="(prefers-color-scheme: dark)" srcset="https://github.com/DevonLantagne/DEXTER-Grader/blob/main/docs/images/importCanvas1.png">
+        <source media="(prefers-color-scheme: light)" srcset="https://github.com/DevonLantagne/DEXTER-Grader/blob/main/docs/images/importCanvas1.png">
+        <img alt="Select New Analytics" src="https://github.com/DevonLantagne/DEXTER-Grader/blob/main/docs/images/importCanvas1.png" width="250">
     </picture>
 </p>
 
