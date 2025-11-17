@@ -1,10 +1,8 @@
-# Writing Rubrics
-
 Rubrics for DEXTER are designed in Microsoft Excel and maintained as `.xlsx` files. Once the Rubric is loaded into DEXTER, it cannot be changed (see developer for assistance – changing rubrics is a future feature).
 
 Consider copying the `RubricTemplate.xlsx` file in the [examples folder](https://github.com/DevonLantagne/DEXTER-Grader/tree/main/examples) to get started!
 
-## Spreadsheet Format
+# Spreadsheet Format
 
 Only one sheet should exist in an Excel file – DEXTER will only read the first sheet in the file.
 
@@ -22,11 +20,11 @@ Each row contains a criterion. Completely empty rows are also acceptable. A crit
 | **Criteria Description** | No           | (string) A more detailed description of the criterion. Consider including more detailed solutions or grading guides. The description is not available on grade printouts - only the instructor can see them when hovering their mouse over the criterion description text.                     |
 
 
-## Example Rubrics
+# Example Rubrics
 
 Example `.xlsx` files can be found in the [examples](https://github.com/DevonLantagne/DEXTER-Grader/tree/main/examples) folder but several examples are explained below.
 
-### Example 1: Standard Format
+## Example 1: Standard Format
 
 Below is a typical rubric format with all columns. This rubric has two problems: “AC AC Superposition” and “Admittance”; each are weighted (1) which will be normalized to 0.5 (50% of total grade). The empty space below the Problem name indicates that the criteria to the right all belong to that problem. The first problem has many criteria which have been cosmetically organized into three parts (a, b, and c). One of the criterion in the first problem has an extra note to remind the grader of what to look for in that problem.
 
@@ -36,7 +34,7 @@ Below is a typical rubric format with all columns. This rubric has two problems:
     </picture>
 </p>
 
-### Example 2: Trimmed Example (only required columns)
+## Example 2: Trimmed Example (only required columns)
 
 Here is an example without the optional Part and Criteria Description columns.
 
@@ -46,7 +44,7 @@ Here is an example without the optional Part and Criteria Description columns.
     </picture>
 </p>
 
-### Example 3: Cosmetic Tables
+## Example 3: Cosmetic Tables
 
 In this example, the empty rows beneath the Problem and Problem Weight header can be merged. Empty rows are also acceptable [row 15].
 
@@ -56,7 +54,7 @@ In this example, the empty rows beneath the Problem and Problem Weight header ca
     </picture>
 </p>
 
-### Example 4: Bad Example!
+## Example 4: Bad Example!
 
 Below are some ways NOT to format the rubric. In this example, there are two violations:
 1. Do not put any notes or text between Problem names [cell A6 and A7], DEXTER will think those are unique problems. Consider moving notes to the Criteria Description column.
