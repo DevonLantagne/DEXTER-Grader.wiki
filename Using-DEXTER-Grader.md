@@ -24,7 +24,11 @@ You can also use your `LEFT` and `RIGHT` arrow keys on your keyboard to change p
 
 # Assessing Using the Rubric
 
+For each criteria item in the `Problem` section, you can assign partial credit or give full credit by clicking the button next to each criteria item.
 
+There are also two buttons at the top of the `Problem` section: `Full Credit` and `No Credit` to quickly assign full or no credit to all criteria items listed for this problem.
+
+For each criteria item there is also a button to enter custom feedback: `FdBk`. Clicking this button will open a text UI to enter custom feedback that will be visible on the student's report. DEXTER logs all feedback across all problems and students within a project which allows you to reuse previous comments. Students with feedback for an item will have `FdBk` in bold text.
 
 # Exporting Graded Rubrics for Students
 
